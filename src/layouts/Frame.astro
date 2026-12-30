@@ -1,0 +1,33 @@
+---
+import '../styles/site.css';
+interface Props { title: string; description?: string; }
+const { title, description = "Han Qiu's personal website." } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="site">
+      <header class="header">
+        <a class="brand" href="/" aria-label="Han Qiu home">HQ<span>.</span></a>
+        <nav aria-label="Main navigation">
+          <a href="/" aria-current={Astro.url.pathname === '/' ? 'page' : undefined}>Home</a>
+          <a href="https://github.com/vibecodingengine">GitHub <span aria-hidden="true">↗</span></a>
+        </nav>
+      </header>
+      <main id="main"><slot /></main>
+      <footer class="footer">
+        <span>© {new Date().getFullYear()} Han Qiu</span>
+        <a href="https://github.com/vibecodingengine">GitHub <span aria-hidden="true">↗</span></a>
+      </footer>
+    </div>
+  </body>
+</html>
