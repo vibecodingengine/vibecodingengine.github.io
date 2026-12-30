@@ -41,3 +41,5 @@ h1 { font-size: clamp(67px, 11vw, 142px); margin: 22px 0 18px; letter-spacing: -
   .header { min-height: 72px; }
   .hero { padding: 80px 0; }
 }
+
+.social-links, .footer-links { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }

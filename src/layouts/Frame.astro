@@ -21,12 +21,16 @@ const { title, description = "Han Qiu's personal website." } = Astro.props;
         <nav aria-label="Main navigation">
           <a href="/" aria-current={Astro.url.pathname === '/' ? 'page' : undefined}>Home</a>
           <a href="https://github.com/vibecodingengine">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/qiu-han/">LinkedIn <span aria-hidden="true">↗</span></a>
         </nav>
       </header>
       <main id="main"><slot /></main>
       <footer class="footer">
         <span>© {new Date().getFullYear()} Han Qiu</span>
-        <a href="https://github.com/vibecodingengine">GitHub <span aria-hidden="true">↗</span></a>
+        <div class="footer-links">
+          <a href="https://github.com/vibecodingengine">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/qiu-han/">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
       </footer>
     </div>
   </body>
