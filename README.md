@@ -18,4 +18,4 @@ When ready to add writing, Astro supports Markdown pages in `src/pages/writing/`
 
 ## Hosting
 
-This private repo can build for GitHub Pages. The deployment workflow is manual-only, and Pages must be explicitly enabled in Settings > Pages (requires an eligible GitHub plan for private repos). GitHub Pages output is publicly visible even though the source repository is private. Do not include private notes, credentials, or unpublished articles in the static output. The site can also be deployed on another static host without changing the source.
+This repository is intended for GitHub Pages. The deployment workflow is manual-only, and Pages must be enabled in Settings > Pages. Both the source repository and the published site are public. Do not include private notes, credentials, or unpublished articles in the static output. The site can also be deployed on another static host without changing the source.
